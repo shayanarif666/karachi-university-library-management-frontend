@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="560" viewBox="0 0 400 560">
+  <rect width="400" height="560" fill="#f1f5f9"/>
+  <!-- book spine -->
+  <rect x="136" y="160" width="12" height="220" rx="3" fill="#cbd5e1"/>
+  <!-- book body -->
+  <rect x="148" y="160" width="116" height="220" rx="4" fill="#e2e8f0"/>
+  <!-- text lines -->
+  <rect x="164" y="190" width="84" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="164" y="208" width="68" height="6" rx="3" fill="#b0bec5"/>
+  <rect x="164" y="222" width="76" height="6" rx="3" fill="#b0bec5"/>
+  <rect x="164" y="236" width="60" height="6" rx="3" fill="#b0bec5"/>
+  <!-- divider line -->
+  <rect x="164" y="256" width="84" height="1" fill="#cbd5e1"/>
+  <!-- lower lines -->
+  <rect x="164" y="268" width="72" height="5" rx="2.5" fill="#b0bec5"/>
+  <rect x="164" y="280" width="55" height="5" rx="2.5" fill="#b0bec5"/>
+  <!-- label -->
+  <text x="200" y="430" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#94a3b8">No Cover</text>
+</svg>
